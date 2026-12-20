@@ -2,7 +2,7 @@
 
 pkgname=omaaudio
 pkgver=0.2.0beta1
-pkgrel=1
+pkgrel=2
 pkgdesc='OmaAudio — audio editing, mixing and mastering for Omarchy'
 arch=('x86_64' 'aarch64')
 url='https://github.com/28allday/omaaudio'

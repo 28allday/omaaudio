@@ -71,7 +71,7 @@ Download the package from the
 the file you downloaded:
 
 ```bash
-sudo pacman -U ~/Downloads/omaaudio-0.2.0beta1-1-x86_64.pkg.tar.zst
+sudo pacman -U ~/Downloads/omaaudio-0.2.0beta1-2-x86_64.pkg.tar.zst
 ```
 
 (The package is unsigned, so pacman won't install it straight from a web
