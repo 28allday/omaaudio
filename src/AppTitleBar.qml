@@ -229,7 +229,6 @@ Rectangle {
         anchors.left: identity.right
         anchors.leftMargin: Theme.s4
         anchors.verticalCenter: parent.verticalCenter
-        height: parent.height
         background: Item {}
         delegate: C.MenuBarItem {
             id: mbi
